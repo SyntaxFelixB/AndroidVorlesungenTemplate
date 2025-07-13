@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="testRunner" value="CHOOSE_PER_TEST" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="gradleJvm" value="#GRADLE_LOCAL_JAVA_HOME" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/woche10weiterekomponenten" />
+            <option value="$PROJECT_DIR$/woche1kotlin" />
+            <option value="$PROJECT_DIR$/woche2jetpackcompose" />
+            <option value="$PROJECT_DIR$/woche3UIStates" />
+            <option value="$PROJECT_DIR$/woche4navigation" />
+            <option value="$PROJECT_DIR$/woche5projektwoche" />
+            <option value="$PROJECT_DIR$/woche6api" />
+            <option value="$PROJECT_DIR$/woche7datenbanken" />
+            <option value="$PROJECT_DIR$/woche8projektwoche2" />
+            <option value="$PROJECT_DIR$/woche9architektur" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>
